@@ -1750,5 +1750,23 @@
     "title": "Searching for distant planets with Astra",
     "coveredOn": "2026-11-25",
     "post": "posts/2026-11-25-openai-astra-exoplanets.md"
+  },
+  {
+    "url": "https://github.com/anthropics/claude-code/blob/main/CHANGELOG.md#21333",
+    "title": "Claude Code v2.1.333",
+    "coveredOn": "2026-12-01",
+    "post": "posts/2026-12-01-claude-code-v2-1-333.md"
+  },
+  {
+    "url": "https://platform.claude.com/docs/en/release-notes/overview#november-30-2026",
+    "title": "Claude API release notes, November 30, 2026",
+    "coveredOn": "2026-12-01",
+    "post": "posts/2026-12-01-claude-api-release-notes.md"
+  },
+  {
+    "url": "https://openai.com/index/people-must-remain-in-control-of-the-future/",
+    "title": "People must remain in control of the future",
+    "coveredOn": "2026-12-01",
+    "post": "posts/2026-12-01-openai-control-of-the-future.md"
   }
 ]
